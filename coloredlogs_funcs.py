@@ -37,7 +37,6 @@ COLOREDLOGS_FUNCS = {
     "لوج_ملون_سيسلوج_سيستيم_تسجيل": "coloredlogs.syslog.SystemLogging",
     "لوج_ملون_سيسلوج_طابق_سيسلوج_هاندلير": "coloredlogs.syslog.match_syslog_handler",
     "لوج_ملون_سيسلوج_كونيكت_إلى_سيسلوج": "coloredlogs.syslog.connect_to_syslog",
-    "لوج_ملون_سيسلوج_هل_سيسلوج_سوبورتيد": "coloredlogs.syslog.is_syslog_supported",
     "لوج_ملون_سيسلوج_ينابل_سيستيم_تسجيل": "coloredlogs.syslog.enable_system_logging",
     "لوج_ملون_ضبط_ليفيل": "coloredlogs.set_level",
     "لوج_ملون_طابق_تدفق_هاندلير": "coloredlogs.match_stream_handler",

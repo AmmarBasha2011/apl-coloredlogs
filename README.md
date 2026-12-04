@@ -24,7 +24,7 @@ pip install coloredlogs
 
 ## الكلمات اللي بتضيفها
 
-**64 عنصراً عربياً** (الدوال: 55، الثوابت: 9).
+**63 عنصراً عربياً** (الدوال: 54، الثوابت: 9).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -56,7 +56,6 @@ pip install coloredlogs
 | `لوج_ملون_سيسلوج_سيستيم_تسجيل` | `coloredlogs.syslog.SystemLogging` | دالة |
 | `لوج_ملون_سيسلوج_طابق_سيسلوج_هاندلير` | `coloredlogs.syslog.match_syslog_handler` | دالة |
 | `لوج_ملون_سيسلوج_كونيكت_إلى_سيسلوج` | `coloredlogs.syslog.connect_to_syslog` | دالة |
-| `لوج_ملون_سيسلوج_هل_سيسلوج_سوبورتيد` | `coloredlogs.syslog.is_syslog_supported` | دالة |
 | `لوج_ملون_سيسلوج_ينابل_سيستيم_تسجيل` | `coloredlogs.syslog.enable_system_logging` | دالة |
 | `لوج_ملون_ضبط_ليفيل` | `coloredlogs.set_level` | دالة |
 | `لوج_ملون_طابق_تدفق_هاندلير` | `coloredlogs.match_stream_handler` | دالة |
