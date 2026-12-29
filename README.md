@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة coloredlogs للغة APL
 
 سجلات ملونة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `coloredlogs`.
